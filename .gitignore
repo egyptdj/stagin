@@ -130,3 +130,6 @@ dmypy.json
 
 data/
 result/
+
+# Claude Code settings
+.claude/*
